@@ -1,3 +1,3 @@
 ![](https://github.com/sivaramgollapudi/Session5Assignment1/blob/master/BlinkingEffect_Image.png)
 
-![](https://github.com/sivaramgollapudi/Session4Assignment1/blob/master/BlinkingEffect_Video.mp4)
+![](https://github.com/sivaramgollapudi/Session5Assignment1/blob/master/BlinkingEffect_Video.mp4)
